@@ -1,0 +1,112 @@
+[
+ {
+  "id": "4a2a21b03fd29b1f",
+  "topic": "foundation",
+  "headline": "Combining protein language models to predict which proteins withstand heat",
+  "summary": "Researchers present MoE-PLMs, a method that blends several protein language models to predict protein heat stability from sequence alone. Such predictions support the design of industrial enzymes and therapeutic antibodies.",
+  "source": "Digital Discovery",
+  "source_title": "MoE-PLMs: Benchmark-Guided Adaptive Fusion of Protein Language Models for Sequence-Based Thermostability Prediction",
+  "url": "https://doi.org/10.1039/d6dd00345a",
+  "published": "2026-12-25",
+  "added": "2026-12-25T18:00:00+00:00"
+ },
+ {
+  "id": "9beb675a498c140f",
+  "topic": "materials",
+  "headline": "Designed proteins guide crystal growth with atomic-level precision",
+  "summary": "Researchers at the UW Medicine Institute for Protein Design created proteins that guide how minerals grow, with atomic-level precision. It is a step toward programming how inorganic materials assemble.",
+  "source": "Phys.org",
+  "source_title": "Custom protein scaffolds guide crystal growth with atomic precision",
+  "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+  "published": "2026-12-24",
+  "added": "2026-12-24T18:00:00+00:00"
+ },
+ {
+  "id": "52cf3ca1129d8ab5",
+  "topic": "research",
+  "headline": "Google AI system turns raw NMR data into molecular structures",
+  "summary": "Google Research introduced a scientist-guided AI system that works out a molecule's structure from raw NMR spectra. It combines rule-based chemistry, 3D machine learning and a team of AI agents. Faster structure checks matter for drug discovery and automated labs.",
+  "source": "Google Research",
+  "source_title": "Transforming raw NMR spectra into precise molecular structures",
+  "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+  "published": "2026-12-23",
+  "added": "2026-12-23T18:00:00+00:00"
+ },
+ {
+  "id": "f9e5bfea3ececd16",
+  "topic": "materials",
+  "headline": "Physics-guided method finds simple equations for predicting material properties",
+  "summary": "A new symbolic regression method, guided by physics, discovers explicit equations that can be used to predict material properties and design materials.",
+  "source": "npj Computational Materials",
+  "source_title": "Physics-templated symbolic regression discovers closed-form, differentiable equations for materials property prediction and design",
+  "url": "https://doi.org/10.1038/s41524-026-02454-7",
+  "published": "2026-12-23",
+  "added": "2026-12-23T18:00:00+00:00"
+ },
+ {
+  "id": "5c605bb9d33636d1",
+  "topic": "research",
+  "headline": "NIMO controller lets AI agents run self-driving lab experiments",
+  "summary": "NIMO controller gives people and AI agents one interface for designing and running experiments. Built on the model context protocol, it connects varied lab hardware with NIMO's experiment-planning algorithms.",
+  "source": "Digital Discovery",
+  "source_title": "NIMO controller: a self-driving laboratory orchestrator based on the model context protocol",
+  "url": "https://doi.org/10.1039/d6dd00769d",
+  "published": "2026-12-22",
+  "added": "2026-12-22T18:00:00+00:00"
+ },
+ {
+  "id": "253530a76ce893de",
+  "topic": "research",
+  "headline": "MIT AI models reduce wear in green hydrogen equipment",
+  "summary": "MIT researchers developed AI models that learn how frequent ramp-ups and restarts wear down electrolyzers, then balance that damage against electricity prices and production demand. Less wear could help hydrogen production work with intermittent renewable power.",
+  "source": "MIT News",
+  "source_title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+  "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+  "published": "2026-12-22",
+  "added": "2026-12-22T18:00:00+00:00"
+ },
+ {
+  "id": "9e4bd4d436945bfc",
+  "topic": "materials",
+  "headline": "Lasers could store information in liquid crystals",
+  "summary": "A team led by CU Boulder physicist Ivan Smalyukh found that liquid crystals, best known from screens, can be manipulated with lasers to potentially store massive amounts of information. The approach may make computers more energy efficient.",
+  "source": "Phys.org",
+  "source_title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
+  "url": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
+  "published": "2026-12-22",
+  "added": "2026-12-22T18:00:00+00:00"
+ },
+ {
+  "id": "446ffdd3202a17c5",
+  "topic": "research",
+  "headline": "OpenAI's GPT-Ada helps physicists with two long-standing problems",
+  "summary": "Two new preprints describe how physicists used OpenAI's GPT-Ada model. One builds a simpler model of an accelerating universe in M-theory; the other moves closer to simulating Standard Model particles in real time.",
+  "source": "OpenAI",
+  "source_title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "published": "2026-12-21",
+  "added": "2026-12-21T18:00:00+00:00"
+ },
+ {
+  "id": "20a9f71e39c2f0f5",
+  "topic": "materials",
+  "headline": "Light can control how a semiconductor crystal deforms",
+  "summary": "Researchers at The University of Osaka showed that light controls both how easily a semiconductor crystal deforms and which crystal planes move first. This opens the possibility of adjusting a semiconductor's strength remotely and reversibly.",
+  "source": "Phys.org",
+  "source_title": "Light offers a new way to control how semiconductors deform",
+  "url": "https://phys.org/news/2026-12-semiconductors-deform.html",
+  "published": "2026-12-21",
+  "added": "2026-12-21T18:00:00+00:00"
+ },
+ {
+  "id": "4201902a9a0d8ea8",
+  "topic": "materials",
+  "headline": "MIT study widens the options for electricity-driven ammonia",
+  "summary": "MIT researchers identified electrolytes and reaction conditions that could make lithium-based ammonia production more efficient. The process avoids the extreme heat and pressure used today, which matters because making ammonia uses about 1.4 percent of the world's energy.",
+  "source": "MIT News",
+  "source_title": "Study opens a route toward more sustainable ammonia production",
+  "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+  "published": "2026-12-21",
+  "added": "2026-12-21T18:00:00+00:00"
+ }
+]

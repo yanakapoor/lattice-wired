@@ -1,0 +1,82 @@
+name: Update news
+
+on:
+  schedule:
+    # 7:07 am and 7:07 pm US Central. Off the hour, when GitHub is less busy.
+    - cron: "7 7,19 * * *"
+      timezone: "America/Chicago"
+  workflow_dispatch: # the "Run workflow" button
+  push: # republish when the site itself is edited
+    branches: [main]
+    paths: ["site/**"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-news
+
+jobs:
+  scan:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover scanner
+      - name: Find and summarize news
+        run: python scanner/scan.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Save the results
+        # Also after a partly failed scan, so finished summaries are kept.
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data
+          if git diff --cached --quiet; then
+            echo "Nothing to save"
+          else
+            git commit -m "News check $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git pull --rebase origin main
+            git push
+          fi
+
+  publish:
+    needs: scan
+    # Publish even when the scan was skipped or partly failed.
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Make browsers fetch the newest page files
+        # Without this, a browser can mix the new page with an old saved script.
+        run: |
+          version=$(cat site/*.css site/*.js | sha256sum | cut -c1-8)
+          sed -i -E "s/\?v=[0-9a-z]+/?v=$version/" site/index.html
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5

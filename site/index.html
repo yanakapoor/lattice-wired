@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lattice Wired</title>
+<meta name="description" content="News on scientific foundation models, AI research models and materials discovery, checked twice a day.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2313294b'/%3E%3Cpath d='M8 8h16v16H8z' stroke='%239cc3ee' stroke-width='1.5' fill='none'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='8' cy='8' r='3.2'/%3E%3Ccircle cx='24' cy='8' r='3.2'/%3E%3Ccircle cx='8' cy='24' r='3.2'/%3E%3Ccircle cx='24' cy='24' r='3.2'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='4.6' fill='%23ff5f05'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+<header>
+  <div class="intro">
+    <h1>Lattice Wired</h1>
+    <p>New scientific foundation models, AI research models and materials discoveries, each with a short summary and a link to the source.</p>
+    <p class="checked"><span id="fresh"></span> <span id="checked">Checked twice a day</span></p>
+  </div>
+  <div class="block">
+    <canvas id="crystal" tabindex="0" role="slider" aria-label="The stories as a crystal, one unit cell each. Arrow keys choose a story, Enter goes to it." aria-valuemin="1" aria-valuemax="1" aria-valuenow="1"></canvas>
+    <p class="cell"><span id="rule" hidden>Perovskite. Each cell is a story. <i class="a">A</i> <i class="b">B</i> <i class="o">O</i></span> <a id="picked" href="#feed" hidden></a></p>
+  </div>
+</header>
+
+<nav aria-label="Filter stories">
+  <div id="topics" role="group" aria-label="Topic"></div>
+  <input id="search" type="search" placeholder="Search stories" aria-label="Search stories" autocomplete="off">
+</nav>
+
+<main>
+  <p id="message" role="status">Loading stories…</p>
+  <div id="feed"></div>
+  <button id="more" type="button" hidden>Show older stories</button>
+  <noscript><p>This page needs JavaScript to show the stories.</p></noscript>
+</main>
+<script src="crystal.js?v=7"></script>
+<script src="app.js?v=7"></script>
+</body>
+</html>
