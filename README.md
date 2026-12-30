@@ -1,6 +1,6 @@
 # Lattice Wired
 
-A news site for scientific foundation models, AI research models and materials discovery. GitHub runs it twice a day: it reads the sources, has Claude choose and summarize what is new, and publishes the site. If nothing is new, nothing is posted.
+A news site for scientific foundation models, AI research models and AI-driven materials discovery. GitHub runs it twice a day: it reads the sources, has Claude choose and summarize what is new, and publishes the site. If nothing is new, nothing is posted.
 
 ## Set up
 

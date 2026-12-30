@@ -15,7 +15,7 @@ TODAY = scan.now().date().isoformat()
 
 
 def item(n=1, **extra):
-    base = scan.make_item("Src", f"Title {n}", f"https://example.com/{n}", TODAY, "text " * 60)
+    base = scan.make_item("Src", f"Title {n}", f"https://example.com/{n}", TODAY, "AI text " * 40)
     return base | extra
 
 
@@ -38,7 +38,7 @@ class FakeClient:
             return NS(stop_reason="pause_turn", usage=usage(self.used), content=[
                 NS(type="web_search_tool_result", content=[hit])])
         assert request["messages"][-1]["role"] == "assistant"
-        finding = {"title": "Found", "published": TODAY, "details": "Facts. " * 30}
+        finding = {"title": "Found", "published": TODAY, "details": "AI facts. " * 30}
         return NS(stop_reason="tool_use", usage=usage(), content=[
             NS(type="thinking"),
             NS(type="tool_use", name="report_findings", input={"findings": [
@@ -67,6 +67,15 @@ class Helpers(unittest.TestCase):
         self.assertTrue(scan.on_topic(item(title="AI finds new battery", text="")))
         self.assertFalse(scan.on_topic(item(title="Chair made of new alloy", text="")))
         self.assertFalse(scan.on_topic(item(title="LLM for poetry", text="")))
+
+    def test_materials_stories_must_involve_ai(self):
+        batch = [item(1, title="Tough new gel", text="Swells in seawater."),
+                 item(2, title="New alloy", text="Found with machine-learning models."),
+                 item(3, title="New model", text="No keyword.")]
+        picks = [scan.Pick(id=n, topic=t, headline="H", summary="S")
+                 for n, t in enumerate(["materials", "materials", "research"])]
+        self.assertEqual([s["source_title"] for s in scan.build_stories(picks, batch)],
+                         ["New alloy", "New model"])
 
     def test_feed(self):
         feed = f"""<rss xmlns:arxiv="http://arxiv.org/schemas/atom" version="2.0"><channel><title>t</title>

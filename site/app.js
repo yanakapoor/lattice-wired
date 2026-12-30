@@ -4,7 +4,7 @@
     all: "All stories",
     foundation: "Scientific foundation models",
     research: "AI research models",
-    materials: "Materials discovery",
+    materials: "AI materials discovery",
   };
   const SHORT = { all: "All", foundation: "Foundation", research: "Research", materials: "Materials" };
   const PAGE = 40;

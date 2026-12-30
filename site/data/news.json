@@ -1,60 +1,5 @@
 [
  {
-  "id": "60cded780d8b6db1",
-  "topic": "materials",
-  "headline": "Self-healing hydrogels mimic hagfish slime to help limit flood damage",
-  "summary": "NTU Singapore scientists have created synthetic hydrogels that mirror the slime of hagfish. The polymers are made from commonly used industrial chemicals and swell within hours in seawater. They are also highly stretchable, reaching nearly 20 times their original length, which suggests possible use against flood damage.",
-  "source": "Phys.org",
-  "source_title": "Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage",
-  "url": "https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html",
-  "published": "2026-12-23",
-  "added": "2026-12-30T08:20:18+00:00"
- },
- {
-  "id": "d8b75955d4741502",
-  "topic": "materials",
-  "headline": "Room-temperature process turns surplus sulfur into polymers without a catalyst",
-  "summary": "Researchers have found a way to make polymers from sulfur at room temperature without a catalyst. Sulfur is a petroleum refining byproduct, with about 7 million metric tons in surplus each year. Conventional methods for using this excess are not environmentally benign, so the new route offers a more eco-friendly option.",
-  "source": "Phys.org",
-  "source_title": "Room-temperature process converts surplus sulfur into polymers without a catalyst",
-  "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
-  "published": "2026-12-23",
-  "added": "2026-12-30T08:20:18+00:00"
- },
- {
-  "id": "12d80567111ee082",
-  "topic": "materials",
-  "headline": "Aluminum catalyst makes longer chains in recyclable sulfur-containing plastics",
-  "summary": "Researchers at Bayreuth and KIT used an aluminum catalyst to produce sulfur-containing plastics with particularly long polymer chains. The longer chains make these recyclable plastics better suited to industrially relevant processing methods. The work was published in Angewandte Chemie.",
-  "source": "Phys.org",
-  "source_title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
-  "url": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
-  "published": "2026-12-23",
-  "added": "2026-12-30T08:20:18+00:00"
- },
- {
-  "id": "8dfd225e3afaacaf",
-  "topic": "materials",
-  "headline": "New method patterns water-attracting and water-repelling zones on 3D objects",
-  "summary": "Researchers developed a method for creating precisely patterned water-attracting and water-repelling regions on 3D-printed objects. The durable surfaces greatly improved water collection. This points to new possibilities for fog harvesting and other technologies that control liquid movement.",
-  "source": "Phys.org",
-  "source_title": "New method patterns water-loving and water-repelling zones on 3D objects",
-  "url": "https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html",
-  "published": "2026-12-23",
-  "added": "2026-12-30T08:20:18+00:00"
- },
- {
-  "id": "d980c6fd769d292f",
-  "topic": "materials",
-  "headline": "MatCollect automates materials data curation and stability screening across databases",
-  "summary": "Computational materials databases now hold tens of millions of calculated structures, but assembling clean datasets from them is still largely manual. MatCollect is a tool that automates curation and stability screening across multiple databases.",
-  "source": "Digital Discovery",
-  "source_title": "MatCollect, an automated materials curation and stability screening tool across multiple databases",
-  "url": "https://doi.org/10.1039/d6dd00735j",
-  "published": "2026-12-23",
-  "added": "2026-12-30T08:20:18+00:00"
- },
- {
   "id": "55b5202616e3da4d",
   "topic": "foundation",
   "headline": "Universal potential DPA4-OpenMD speeds up accurate materials simulations",
@@ -110,28 +55,6 @@
   "added": "2026-12-30T08:20:08+00:00"
  },
  {
-  "id": "08a9aaad91aff9c9",
-  "topic": "materials",
-  "headline": "Nickel-based Prussian blue analog with a structure once thought impossible",
-  "summary": "A Kyushu University team synthesized the first Prussian blue analog whose three-dimensional framework has nickel ions at every metal site. In lab tests, the sodium-containing sample let protons pass through more easily than any previously reported analog. Such materials are promising as solid electrolytes for fuel cells and other energy technologies.",
-  "source": "Phys.org",
-  "source_title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
-  "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
-  "published": "2026-12-28",
-  "added": "2026-12-30T08:20:08+00:00"
- },
- {
-  "id": "b24d046b159a8d03",
-  "topic": "materials",
-  "headline": "3D electron diffraction tracks how flexible zeolites change under gas pressure",
-  "summary": "Researchers at the Dalian Institute of Chemical Physics developed a gas adsorption crystallography method using three-dimensional electron diffraction. It resolves the atomic-scale structural evolution of zeolites at different gas pressures. The results reveal the host-guest interactions behind zeolite adsorption, offering a new strategy for understanding structure-performance relationships.",
-  "source": "Phys.org",
-  "source_title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
-  "url": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
-  "published": "2026-12-28",
-  "added": "2026-12-30T08:20:08+00:00"
- },
- {
   "id": "3f5b4138042b43e2",
   "topic": "research",
   "headline": "XRDreader uses agentic AI to build validated X-ray diffraction databases from papers",
@@ -154,17 +77,6 @@
   "added": "2026-12-30T08:20:08+00:00"
  },
  {
-  "id": "12b00cb961647447",
-  "topic": "materials",
-  "headline": "New annealing method enables low-loss scaling of perovskite solar modules",
-  "summary": "A new annealing method is reported that allows perovskite solar modules to be scaled up with low losses.",
-  "source": "Phys.org",
-  "source_title": "New annealing method enables low-loss scaling of perovskite solar modules",
-  "url": "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html",
-  "published": "2026-12-24",
-  "added": "2026-12-30T08:20:08+00:00"
- },
- {
   "id": "4a2a21b03fd29b1f",
   "topic": "foundation",
   "headline": "Combining protein language models to predict which proteins withstand heat",
@@ -174,17 +86,6 @@
   "url": "https://doi.org/10.1039/d6dd00345a",
   "published": "2026-12-25",
   "added": "2026-12-25T18:00:00+00:00"
- },
- {
-  "id": "9beb675a498c140f",
-  "topic": "materials",
-  "headline": "Designed proteins guide crystal growth with atomic-level precision",
-  "summary": "Researchers at the UW Medicine Institute for Protein Design created proteins that guide how minerals grow, with atomic-level precision. It is a step toward programming how inorganic materials assemble.",
-  "source": "Phys.org",
-  "source_title": "Custom protein scaffolds guide crystal growth with atomic precision",
-  "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-  "published": "2026-12-24",
-  "added": "2026-12-24T18:00:00+00:00"
  },
  {
   "id": "52cf3ca1129d8ab5",
@@ -231,17 +132,6 @@
   "added": "2026-12-22T18:00:00+00:00"
  },
  {
-  "id": "9e4bd4d436945bfc",
-  "topic": "materials",
-  "headline": "Lasers could store information in liquid crystals",
-  "summary": "A team led by CU Boulder physicist Ivan Smalyukh found that liquid crystals, best known from screens, can be manipulated with lasers to potentially store massive amounts of information. The approach may make computers more energy efficient.",
-  "source": "Phys.org",
-  "source_title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
-  "url": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
-  "published": "2026-12-22",
-  "added": "2026-12-22T18:00:00+00:00"
- },
- {
   "id": "446ffdd3202a17c5",
   "topic": "research",
   "headline": "OpenAI's GPT-Ada helps physicists with two long-standing problems",
@@ -249,28 +139,6 @@
   "source": "OpenAI",
   "source_title": "GPT-Ada helps physicists make progress on decades-old problems",
   "url": "https://openai.com/index/gpt-ada-physics",
-  "published": "2026-12-21",
-  "added": "2026-12-21T18:00:00+00:00"
- },
- {
-  "id": "20a9f71e39c2f0f5",
-  "topic": "materials",
-  "headline": "Light can control how a semiconductor crystal deforms",
-  "summary": "Researchers at The University of Osaka showed that light controls both how easily a semiconductor crystal deforms and which crystal planes move first. This opens the possibility of adjusting a semiconductor's strength remotely and reversibly.",
-  "source": "Phys.org",
-  "source_title": "Light offers a new way to control how semiconductors deform",
-  "url": "https://phys.org/news/2026-12-semiconductors-deform.html",
-  "published": "2026-12-21",
-  "added": "2026-12-21T18:00:00+00:00"
- },
- {
-  "id": "4201902a9a0d8ea8",
-  "topic": "materials",
-  "headline": "MIT study widens the options for electricity-driven ammonia",
-  "summary": "MIT researchers identified electrolytes and reaction conditions that could make lithium-based ammonia production more efficient. The process avoids the extreme heat and pressure used today, which matters because making ammonia uses about 1.4 percent of the world's energy.",
-  "source": "MIT News",
-  "source_title": "Study opens a route toward more sustainable ammonia production",
-  "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
   "published": "2026-12-21",
   "added": "2026-12-21T18:00:00+00:00"
  }

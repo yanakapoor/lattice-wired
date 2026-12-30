@@ -48,7 +48,8 @@ JOURNALS = [
 ]
 
 AI_WORDS = [
-    "machine learning", "deep learning", "neural", "foundation model", "language model",
+    "machine learning", "machine-learning", "machine-learned", "deep learning", "deep-learning",
+    "symbolic regression", "neural", "foundation model", "language model",
     "llm", "generative", "diffusion model", "transformer", "artificial intelligence",
     "ai", "active learning", "autonomous", "self-driving lab", "interatomic potential",
     "force field", "agent", "agents", "agentic", "pretrained", "pre-trained",

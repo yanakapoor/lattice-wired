@@ -40,8 +40,9 @@ SYSTEM = """You edit a news site for readers who follow three topics:
 models of atoms, molecules, proteins, materials, weather or physics.
 - "research": AI research models. Notable new AI models, or AI systems and agents that do or \
 speed up scientific research.
-- "materials": materials discovery. New materials, or new methods for finding, predicting, \
-designing or making them.
+- "materials": materials discovery that uses AI. Machine learning or other AI used to find, \
+predict, design, make or study materials, or data and tools built for that. The item itself must \
+say AI is involved; skip all other materials science, however notable.
 
 You receive a JSON list of candidate items. Choose the ones worth a reader's time and summarize them.
 
@@ -142,7 +143,7 @@ def is_web_url(url: str) -> bool:
 
 
 def has_word(text: str, words: list[str]) -> bool:
-    return re.search(r"\b(" + "|".join(map(re.escape, words)) + r")\b", text, re.I) is not None
+    return re.search(r"\b(" + "|".join(map(re.escape, words)) + r")s?\b", text, re.I) is not None
 
 
 def on_topic(item: dict) -> bool:
@@ -391,6 +392,9 @@ def build_stories(picks: list[Pick], batch: list[dict]) -> list[dict]:
             continue
         used.add(pick.id)
         item = batch[pick.id]
+        # Materials news is only for this site if AI is involved, so check Claude's choice.
+        if pick.topic == "materials" and not has_word(f"{item['title']} {item['text']}", config.AI_WORDS):
+            continue
         stories.append({
             "id": key(item["url"]),
             "topic": pick.topic,
