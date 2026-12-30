@@ -1,5 +1,16 @@
 [
  {
+  "id": "8cf18602511fc1bb",
+  "topic": "materials",
+  "headline": "Automated pipeline builds phase diagrams for 21 metals using machine-learning potentials",
+  "summary": "Researchers built CALPHAD databases for 21 metals and their 210 binary systems using molecular dynamics with a universal machine-learning potential. The pipeline does not use experimental data in the Gibbs energies. Its melting points differ from experiment by 111 K on average, and the method is intended to make computed phase diagrams more reliable.",
+  "source": "arXiv",
+  "source_title": "Automated first-principles phase diagram calculations",
+  "url": "https://arxiv.org/abs/2612.46859",
+  "published": "2026-12-30",
+  "added": "2026-12-30T14:00:38+00:00"
+ },
+ {
   "id": "55b5202616e3da4d",
   "topic": "foundation",
   "headline": "Universal potential DPA4-OpenMD speeds up accurate materials simulations",
