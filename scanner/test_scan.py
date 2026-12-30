@@ -8,6 +8,7 @@ from pathlib import Path
 from types import SimpleNamespace as NS
 from unittest import mock
 
+import config
 import scan
 
 TODAY = scan.now().date().isoformat()
@@ -25,15 +26,16 @@ def usage(searches=0):
 class FakeClient:
     """Stands in for Claude: runs a search, then publishes the first item of every batch."""
 
-    def __init__(self, fail=False):
-        self.fail, self.asked, self.searches = fail, [], 0
+    def __init__(self, fail=False, used=1):
+        self.fail, self.asked, self.searches, self.used, self.allowed = fail, [], 0, used, []
         self.messages = self
 
     def create(self, **request):
         self.searches += 1
+        self.allowed.append(request["tools"][0]["max_uses"])
         if self.searches == 1:
             hit = NS(url="https://news.site/a?utm_source=x")
-            return NS(stop_reason="pause_turn", usage=usage(1), content=[
+            return NS(stop_reason="pause_turn", usage=usage(self.used), content=[
                 NS(type="web_search_tool_result", content=[hit])])
         assert request["messages"][-1]["role"] == "assistant"
         finding = {"title": "Found", "published": TODAY, "details": "Facts. " * 30}
@@ -106,7 +108,7 @@ class FullRun(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
-        for name in ("NEWS_FILE", "STATUS_FILE", "SEEN_FILE"):
+        for name in ("NEWS_FILE", "STATUS_FILE", "SEEN_FILE", "SCANS_FILE"):
             patch = mock.patch.object(scan, name, Path(folder.name) / f"{name}.json")
             patch.start()
             self.addCleanup(patch.stop)
@@ -137,6 +139,25 @@ class FullRun(unittest.TestCase):
         retry = FakeClient()
         self.assertEqual(scan.run(retry), 0)
         self.assertEqual(len(retry.asked), 1)
+
+    def test_daily_scan_limit(self):
+        for _ in range(config.MAX_SCANS_PER_DAY):  # failed scans count too
+            scan.run(FakeClient(fail=True))
+        client = FakeClient()
+        self.assertEqual(scan.run(client), 0)
+        self.assertEqual((client.searches, client.asked), (0, []))
+        yesterday = (scan.now() - timedelta(days=1)).date().isoformat()
+        scan.save(scan.SCANS_FILE, {yesterday: config.MAX_SCANS_PER_DAY})
+        scan.run(client)
+        self.assertEqual(len(client.asked), 1)
+
+    def test_search_limit_covers_the_whole_scan(self):
+        client = FakeClient()
+        scan.run(client)
+        self.assertEqual(client.allowed, [config.WEB_SEARCHES, config.WEB_SEARCHES - 1])
+        greedy = FakeClient(used=config.WEB_SEARCHES)
+        self.assertEqual(scan.run(greedy), 0)  # the other sources still go ahead
+        self.assertEqual(greedy.searches, 1)
 
 
 if __name__ == "__main__":

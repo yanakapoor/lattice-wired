@@ -19,6 +19,10 @@ A news site for scientific foundation models, AI research models and materials d
 
 To remove a story, delete its block from `site/data/news.json`. It will not come back while it is remembered in `data/seen.json` (120 days).
 
+## Limits on Claude use
+
+Visitors never use Claude: the public site is finished pages. Only a scan does, and only the schedule or someone with write access can start one. `scanner/config.py` caps each day at 4 scans, and each scan at 5 web searches and 160 candidate items.
+
 ## If something goes wrong
 
 Open **Actions** and click the latest run. Its summary lists the stories added, any source that could not be read and how much Claude was used. A failed run is retried at the next scheduled time.

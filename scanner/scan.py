@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NEWS_FILE = ROOT / "site" / "data" / "news.json"
 STATUS_FILE = ROOT / "site" / "data" / "status.json"
 SEEN_FILE = ROOT / "data" / "seen.json"
+SCANS_FILE = ROOT / "data" / "scans.json"
 USER_AGENT = "ai-materials-news/1.0 (news feed reader)"
 SEEN_DAYS = 120
 
@@ -308,11 +309,7 @@ def web_search(client, usage: dict) -> list[dict]:
             "additionalProperties": False,
         },
     }
-    tools = [
-        {"type": "web_search_20260318", "name": "web_search",
-         "max_uses": config.WEB_SEARCHES, "allowed_callers": ["direct"]},
-        report,
-    ]
+    search = {"type": "web_search_20260318", "name": "web_search", "allowed_callers": ["direct"]}
     messages = [{"role": "user", "content": (
         f"Today is {today}. Search the web for news published since {since} about: scientific "
         "foundation models, new AI models or AI agents for scientific research, and AI-driven "
@@ -325,8 +322,13 @@ def web_search(client, usage: dict) -> list[dict]:
     )}]
     real_urls: set[str] = set()
     for _ in range(6):
+        # The API's limit is per request, so count across requests to keep it per scan.
+        left = config.WEB_SEARCHES - usage["searches"]
+        if left <= 0:
+            raise RuntimeError("web search limit reached before it finished")
         response = client.messages.create(
-            model=config.MODEL, max_tokens=16000, tools=tools, messages=messages,
+            model=config.MODEL, max_tokens=16000, messages=messages,
+            tools=[search | {"max_uses": left}, report],
             output_config={"effort": "medium"})
         count(usage, response)
         for block in response.content:
@@ -416,6 +418,13 @@ def run(client) -> int:
     news, seen = load(NEWS_FILE, []), load(SEEN_FILE, {})
     usage = {"input": 0, "output": 0, "searches": 0}
     today = now().date()
+
+    scans = load(SCANS_FILE, {}).get(today.isoformat(), 0)
+    if scans >= config.MAX_SCANS_PER_DAY:
+        print(f"Daily limit of {config.MAX_SCANS_PER_DAY} scans reached, so Claude was not used.")
+        return 0
+    # Saved first, so a scan that fails later still counts.
+    save(SCANS_FILE, {today.isoformat(): scans + 1})
 
     print("Reading sources")
     items, problems = collect()

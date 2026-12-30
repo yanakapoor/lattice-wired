@@ -4,6 +4,9 @@
 # "claude-haiku-5-5" is the low-cost choice; "claude-opus-5-6" is stronger but costs more.
 MODEL = "claude-haiku-5-5"
 
+# Most scans that may use Claude in one day (UTC), however they are started. Two are scheduled.
+MAX_SCANS_PER_DAY = 4
+
 # How many days back a story may have been published and still count as news.
 MAX_AGE_DAYS = 7
 
