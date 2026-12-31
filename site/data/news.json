@@ -1,5 +1,93 @@
 [
  {
+  "id": "d88133766e9085dc",
+  "topic": "materials",
+  "headline": "Language models propose cerium-based magnetic compositions, with DFT-tested candidates",
+  "summary": "A generative language model proposed cerium, cobalt, iron and copper compositions, and a fine-tuned Llama 3 wrote their crystal structures from composition alone. A universal potential and a magnetism screen reduced 167,823 structures to 371 for density functional theory checks. Eight compositions with no known phase are proposed for synthesis.",
+  "source": "arXiv",
+  "source_title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+  "url": "https://arxiv.org/abs/2612.48995",
+  "published": "2026-12-31",
+  "added": "2026-12-31T14:00:36+00:00"
+ },
+ {
+  "id": "e8075f330b7fbeea",
+  "topic": "materials",
+  "headline": "CatPass predicts catalyst reaction barriers with a 609-fold screening speedup",
+  "summary": "CatPass is a generative framework trained on 239,000 climbing-image nudged elastic band pathways across 3,296 exposed intermetallic facets. It predicts activation barriers in about 100 ms, with a 0.070 eV median error on out-of-distribution systems. The approach aims to speed up the search for better catalysts.",
+  "source": "arXiv",
+  "source_title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+  "url": "https://arxiv.org/abs/2612.48191",
+  "published": "2026-12-31",
+  "added": "2026-12-31T14:00:36+00:00"
+ },
+ {
+  "id": "a244a9da3b6c77d6",
+  "topic": "materials",
+  "headline": "AmorphousMat offers 202,741 computed amorphous structures for materials research",
+  "summary": "AmorphousMat is a database of amorphous structures built from JARVIS-DFT and Alexandria with a melt-quench protocol and the ALIGNN-FF force field. ALIGNN-FF was the most accurate of 21 universal force fields tested through the same protocol. A graph-based diffusion model can generate a glass from composition alone in about 50 seconds.",
+  "source": "arXiv",
+  "source_title": "AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling",
+  "url": "https://arxiv.org/abs/2612.47486",
+  "published": "2026-12-31",
+  "added": "2026-12-31T14:00:36+00:00"
+ },
+ {
+  "id": "6f09d5c37321e58c",
+  "topic": "materials",
+  "headline": "MagLM adapts an open language model to predict and design magnetic materials",
+  "summary": "MagLM is a domain-adapted language model framework for predicting magnetic properties and designing new magnetic materials. Multitask fine-tuning cut prediction errors by 63.6 to 95.4 percent relative to the pretrained model. Its predicted Curie temperatures for synthesized Er2-xYbxIn samples followed the measured trend of suppressed magnetic ordering.",
+  "source": "arXiv",
+  "source_title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+  "url": "https://arxiv.org/abs/2612.47541",
+  "published": "2026-12-31",
+  "added": "2026-12-31T14:00:36+00:00"
+ },
+ {
+  "id": "eb59323cbeda163a",
+  "topic": "materials",
+  "headline": "Machine-learning search predicts boron telluride compounds, one a candidate superhard phase",
+  "summary": "Researchers used evolutionary structure searches accelerated by a machine-learning potential, followed by DFT, to explore the boron-tellurium system. They identified two boron-rich tellurides, with B13Te predicted to be dynamically and mechanically stable and a candidate metastable superhard material. The study also reports that B13Te is metallic and may be superconducting at 38-44 K.",
+  "source": "arXiv",
+  "source_title": "Evolutionary structure prediction and first-principles study of missing binary compounds in the B-Te system",
+  "url": "https://arxiv.org/abs/2612.47208",
+  "published": "2026-12-31",
+  "added": "2026-12-31T14:00:36+00:00"
+ },
+ {
+  "id": "e1200f4444a1e7d6",
+  "topic": "research",
+  "headline": "Benchmark tests whether AI agents can run materials simulations reliably",
+  "summary": "The authors introduce a benchmark measuring how accurately and efficiently AI agents calculate electronic band structures and phonon frequencies. They find agents can already estimate many properties with high accuracy. However, calculation efficiency still needs improvement before agents can be used for frontier materials simulations.",
+  "source": "arXiv",
+  "source_title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+  "url": "https://arxiv.org/abs/2612.47202",
+  "published": "2026-12-31",
+  "added": "2026-12-31T14:00:36+00:00"
+ },
+ {
+  "id": "018d3f5fab621322",
+  "topic": "research",
+  "headline": "Benchmark finds AI agents often fall short as autonomous computational chemists",
+  "summary": "ChemScientistBench contains 40 open-ended computational chemistry questions drawn from the literature. Mean scores across 14 agents ranged from 13.54 to 64.67 out of 100, and providing reference research plans raised scores by an average of 9.21 points. Some agents omitted calculations needed to test their hypotheses, showing a gap between running calculations and drawing sound conclusions.",
+  "source": "arXiv",
+  "source_title": "ChemScientistBench: can AI agents work as computational chemists?",
+  "url": "https://arxiv.org/abs/2612.48285",
+  "published": "2026-12-31",
+  "added": "2026-12-31T14:00:36+00:00"
+ },
+ {
+  "id": "b02689b543c89057",
+  "topic": "research",
+  "headline": "General-purpose LLMs outperform specialized models at predicting protein circular permutation sites",
+  "summary": "The study tested general-purpose language models against specialized protein predictors on 527 experimentally characterized sites in nine proteins. Among 210 benchmark entries, GPT-6.3-astra achieved the best average rank across four evaluation metrics, ahead of all specialized predictors in the overall ranking. The authors suggest general models may help with protein design tasks that remain hard for specialized tools.",
+  "source": "arXiv",
+  "source_title": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
+  "url": "https://arxiv.org/abs/2612.48402",
+  "published": "2026-12-31",
+  "added": "2026-12-31T14:00:36+00:00"
+ },
+ {
   "id": "8cf18602511fc1bb",
   "topic": "materials",
   "headline": "Automated pipeline builds phase diagrams for 21 metals using machine-learning potentials",
