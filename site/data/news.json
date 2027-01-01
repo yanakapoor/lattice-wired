@@ -1,5 +1,16 @@
 [
  {
+  "id": "50dd9c0c8210964b",
+  "topic": "materials",
+  "headline": "Reinforcement learning tunes defects to boost superconducting magnet current",
+  "summary": "MIT researchers used reinforcement learning, an AI technique, to simulate thousands of arrangements of tiny microstructural defects in superconducting magnets. Their approach increased the maximum current density of superconducting thin films by 15-fold compared with random defect configurations. The researchers say it could speed up designing materials for energy, medical and quantum devices.",
+  "source": "MIT News",
+  "source_title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+  "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+  "published": "2026-12-31",
+  "added": "2027-01-01T02:08:09+00:00"
+ },
+ {
   "id": "d88133766e9085dc",
   "topic": "materials",
   "headline": "Language models propose cerium-based magnetic compositions, with DFT-tested candidates",
