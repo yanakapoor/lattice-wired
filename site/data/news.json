@@ -1,5 +1,126 @@
 [
  {
+  "id": "0d9f699f8cf4c805",
+  "topic": "foundation",
+  "headline": "Test finds machine-learned potentials give false remote effects on reaction barriers",
+  "summary": "Researchers placed distant molecules 100 Angstrom from a reaction, where they should have no effect, and found that 18 of 24 released potentials changed the barrier by up to 1.9 kcal/mol. The false effect tracked errors in predicted reactivity trends, and a local charge adjustment suppressed it. The test is released as a program.",
+  "source": "arXiv",
+  "source_title": "A Distant Molecule Exposes Errors in the Reactivity Trends of Machine-Learned Interatomic Potentials",
+  "url": "https://arxiv.org/abs/2612.49426",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "ab7419fdb5073ca4",
+  "topic": "foundation",
+  "headline": "Cryomni, a cryo-EM foundation model, improves structure detection and model building",
+  "summary": "Cryomni is a foundation model pretrained with self-supervised learning on about 22,000 experimental cryo-EM density maps. After fine-tuning, it improved detection of atoms, amino acids, secondary structures and DNA/RNA density. It also improved protein backbone tracing and template-based assembly of protein complexes.",
+  "source": "arXiv",
+  "source_title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+  "url": "https://arxiv.org/abs/2612.49778",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "87f2859473aeeaa0",
+  "topic": "foundation",
+  "headline": "UniQSENet learns a universal model for quasiparticle band structure corrections",
+  "summary": "A single model, UniQSENet, learns the many-body GW correction to density functional theory in real space across crystals. It reduces the mean absolute band-gap error by about 60% relative to the baseline. Trained on 17,169 crystals, it gives a mean absolute quasiparticle energy error of 81.2 meV on 1,062 unseen crystals.",
+  "source": "arXiv",
+  "source_title": "A universal model for quasiparticle electronic structure",
+  "url": "https://arxiv.org/abs/2612.50927",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "29ea1311d6a7b865",
+  "topic": "materials",
+  "headline": "SCALAR generates stable catalyst surfaces from target reaction energetics",
+  "summary": "SCALAR combines a conditional latent diffusion model trained on 2.36 million surfaces with reinforcement learning to design catalyst surfaces. For oxygen evolution and reduction, 61.8% and 90.2% of generated surfaces were stable with lower predicted overpotentials than commercial RuO2 and Pt. This offers a direct route to catalyst candidates instead of screening predefined structures.",
+  "source": "arXiv",
+  "source_title": "Direct generation of stable catalyst surfaces from target reaction energetics",
+  "url": "https://arxiv.org/abs/2612.50338",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "643f21f1febf4439",
+  "topic": "materials",
+  "headline": "Reinforcement learning trains a 4B agent to search for new stable crystals",
+  "summary": "An LLM-based agent trained with reinforcement learning proposes crystal structures and checks their stability and properties over multiple turns. It nearly doubles the rate of stable, unique and novel structures over supervised fine-tuning, and finds up to 7 times more wide-gap materials than a state-of-the-art model. The agent was also used to search for lead-free perovskites for solar cells.",
+  "source": "arXiv",
+  "source_title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+  "url": "https://arxiv.org/abs/2612.50434",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "c13d4d3659fd6e54",
+  "topic": "materials",
+  "headline": "Language models infer atomic structures of materials from characterization data",
+  "summary": "Fine-tuned language and vision-language models, from 270 million to 14 billion parameters, generate complete crystal structures from simulated characterization data. Knowing the space group raised the fraction of correct structures by a median of 17 percentage points, more than any single measurement. X-ray diffraction and electron microscopy helped most among the measurements.",
+  "source": "arXiv",
+  "source_title": "Language models infer atomic structures from multimodal characterization data",
+  "url": "https://arxiv.org/abs/2612.49797",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "b674209a384a0c86",
+  "topic": "materials",
+  "headline": "LLM agents with multiobjective feedback explore materials design trade-offs better",
+  "summary": "The study compares feedback types for an LLM generator-evaluator workflow on superalloy design and molecular design under 1,000 oracle calls. Multiobjective feedback outperformed scalarized feedback in every setting, and multivariate score vectors were the most consistent choice. LLM agents reached higher hypervolume than evolutionary baselines in every alloy experiment.",
+  "source": "arXiv",
+  "source_title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+  "url": "https://arxiv.org/abs/2612.50677",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "29268a1d4b877b02",
+  "topic": "research",
+  "headline": "Agent-Driven Lab gives AI agents one interface to simulated and physical instruments",
+  "summary": "The platform lets agents refine protocols in simulation and run them in the laboratory without changing code or prompts. Six models were tested on 60 tasks, performing well on predefined workflows but struggling with iterative exploration. None scored above zero on five long-horizon, cross-device tasks.",
+  "source": "arXiv",
+  "source_title": "Verifiable autonomous experimentation across virtual and physical laboratories",
+  "url": "https://arxiv.org/abs/2612.50691",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "6af97a42d80e8e93",
+  "topic": "research",
+  "headline": "Newtonometry benchmark finds top AI agent passes 40.7% of applied science tasks",
+  "summary": "Newtonometry is a benchmark of 41 applied-science tasks written by practicing scientists, where most task folders contain something wrong or misleading. Across 36 model configurations, the top one passes 40.7% of attempts and the median passes 5.3%. Only two tasks are released in full, with the rest held out to protect the leaderboard.",
+  "source": "arXiv",
+  "source_title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+  "url": "https://arxiv.org/abs/2612.49532",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "615dad620c7d0b7e",
+  "topic": "research",
+  "headline": "GROVE guides diverse exploration for autonomous scientific problem-solving agents",
+  "summary": "GROVE is a three-stage autonomous research framework that samples orthogonal directions before screening candidates and refining finalists. It outperforms same-backbone research frameworks on 18 of 22 TDC-ADMET tasks. It also achieves a 46.4% higher median relative gain on 10 NatureBench Lite tasks.",
+  "source": "arXiv",
+  "source_title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+  "url": "https://arxiv.org/abs/2612.50156",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
+  "id": "34cd4152c306f624",
+  "topic": "research",
+  "headline": "General multimodal LLM performs spatial transcriptomics analyses without specialized tools",
+  "summary": "A general multimodal language model was tested across 38 single-cell, spatial and spatiotemporal analyses, working from figures and tables alone. It ordered shuffled brain sections, reconstructed missing tissue maps and captured early signs of cell division. The authors say no specialized models or bioinformatics tools were used beyond statistical analysis and visualization.",
+  "source": "arXiv",
+  "source_title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+  "url": "https://arxiv.org/abs/2612.50643",
+  "published": "2027-01-01",
+  "added": "2027-01-01T13:58:11+00:00"
+ },
+ {
   "id": "50dd9c0c8210964b",
   "topic": "materials",
   "headline": "Reinforcement learning tunes defects to boost superconducting magnet current",
