@@ -1,5 +1,16 @@
 [
  {
+  "id": "f0b36465badbecc9",
+  "topic": "research",
+  "headline": "Apodex releases Flash 1.0, a model trained for scientific discovery",
+  "summary": "Apodex has made Flash 1.0 available through its API, a mixture-of-experts model trained from scratch for scientific discovery. It activates about 7 billion of its 200 billion parameters per token and was trained on millions of executable research environments across life sciences, physics, Earth science and mathematics. It is designed to help scientists review literature, test hypotheses, write and debug code, and check whether published results can be reproduced.",
+  "source": "prnewswire.com",
+  "source_title": "Introducing Apodex Flash 1.0, the first foundation model of 2027 -- born in Silicon Valley and built for scientific discovery",
+  "url": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
+  "published": "2027-01-01",
+  "added": "2027-01-02T01:57:07+00:00"
+ },
+ {
   "id": "0d9f699f8cf4c805",
   "topic": "foundation",
   "headline": "Test finds machine-learned potentials give false remote effects on reaction barriers",
